@@ -1,0 +1,495 @@
+{
+ "referenceDate": "2026-12-22",
+ "items": [
+  {
+   "id": "equ_001",
+   "name": "Treadmill",
+   "type": "cardio",
+   "brand": "Life Fitness",
+   "purchaseDate": "2026-01-17",
+   "cost": 33100,
+   "quantity": 4,
+   "condition": "good"
+  },
+  {
+   "id": "equ_002",
+   "name": "Treadmill #2",
+   "type": "cardio",
+   "brand": "Precor",
+   "purchaseDate": "2024-11-16",
+   "cost": 68600,
+   "quantity": 3,
+   "condition": "broken"
+  },
+  {
+   "id": "equ_003",
+   "name": "Elliptical Trainer",
+   "type": "cardio",
+   "brand": "Precor",
+   "purchaseDate": "2022-07-19",
+   "cost": 24100,
+   "quantity": 4,
+   "condition": "good"
+  },
+  {
+   "id": "equ_004",
+   "name": "Elliptical Trainer #2",
+   "type": "cardio",
+   "brand": "Concept2",
+   "purchaseDate": "2022-11-30",
+   "cost": 30900,
+   "quantity": 3,
+   "condition": "good"
+  },
+  {
+   "id": "equ_005",
+   "name": "Spin Bike",
+   "type": "cardio",
+   "brand": "Life Fitness",
+   "purchaseDate": "2023-11-09",
+   "cost": 44300,
+   "quantity": 4,
+   "condition": "good"
+  },
+  {
+   "id": "equ_006",
+   "name": "Spin Bike #2",
+   "type": "cardio",
+   "brand": "Concept2",
+   "purchaseDate": "2025-05-08",
+   "cost": 45600,
+   "quantity": 1,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_007",
+   "name": "Spin Bike #3",
+   "type": "cardio",
+   "brand": "Matrix",
+   "purchaseDate": "2026-09-11",
+   "cost": 38600,
+   "quantity": 1,
+   "condition": "good"
+  },
+  {
+   "id": "equ_008",
+   "name": "Rowing Machine",
+   "type": "cardio",
+   "brand": "Concept2",
+   "purchaseDate": "2026-04-15",
+   "cost": 59700,
+   "quantity": 4,
+   "condition": "good"
+  },
+  {
+   "id": "equ_009",
+   "name": "Stair Climber",
+   "type": "cardio",
+   "brand": "Concept2",
+   "purchaseDate": "2024-03-29",
+   "cost": 37500,
+   "quantity": 3,
+   "condition": "good"
+  },
+  {
+   "id": "equ_010",
+   "name": "Stair Climber #2",
+   "type": "cardio",
+   "brand": "Life Fitness",
+   "purchaseDate": "2025-10-17",
+   "cost": 77700,
+   "quantity": 3,
+   "condition": "good"
+  },
+  {
+   "id": "equ_011",
+   "name": "Stair Climber #3",
+   "type": "cardio",
+   "brand": "Precor",
+   "purchaseDate": "2023-01-06",
+   "cost": 57200,
+   "quantity": 2,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_012",
+   "name": "Air Bike",
+   "type": "cardio",
+   "brand": "Life Fitness",
+   "purchaseDate": "2023-04-01",
+   "cost": 26300,
+   "quantity": 4,
+   "condition": "good"
+  },
+  {
+   "id": "equ_013",
+   "name": "Leg Press",
+   "type": "strength",
+   "brand": "Matrix",
+   "purchaseDate": "2022-02-08",
+   "cost": 36400,
+   "quantity": 1,
+   "condition": "good"
+  },
+  {
+   "id": "equ_014",
+   "name": "Leg Press #2",
+   "type": "strength",
+   "brand": "Technogym",
+   "purchaseDate": "2022-01-31",
+   "cost": 69700,
+   "quantity": 1,
+   "condition": "good"
+  },
+  {
+   "id": "equ_015",
+   "name": "Chest Press Machine",
+   "type": "strength",
+   "brand": "Matrix",
+   "purchaseDate": "2020-02-03",
+   "cost": 31900,
+   "quantity": 1,
+   "condition": "good"
+  },
+  {
+   "id": "equ_016",
+   "name": "Lat Pulldown",
+   "type": "strength",
+   "brand": "Life Fitness",
+   "purchaseDate": "2023-11-01",
+   "cost": 41500,
+   "quantity": 3,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_017",
+   "name": "Lat Pulldown #2",
+   "type": "strength",
+   "brand": "Matrix",
+   "purchaseDate": "2024-03-01",
+   "cost": 43700,
+   "quantity": 1,
+   "condition": "good"
+  },
+  {
+   "id": "equ_018",
+   "name": "Smith Machine",
+   "type": "strength",
+   "brand": "Technogym",
+   "purchaseDate": "2022-12-27",
+   "cost": 59700,
+   "quantity": 4,
+   "condition": "good"
+  },
+  {
+   "id": "equ_019",
+   "name": "Cable Crossover",
+   "type": "strength",
+   "brand": "Life Fitness",
+   "purchaseDate": "2022-02-26",
+   "cost": 65800,
+   "quantity": 3,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_020",
+   "name": "Cable Crossover #2",
+   "type": "strength",
+   "brand": "Technogym",
+   "purchaseDate": "2021-05-14",
+   "cost": 69800,
+   "quantity": 2,
+   "condition": "good"
+  },
+  {
+   "id": "equ_021",
+   "name": "Leg Extension",
+   "type": "strength",
+   "brand": "Life Fitness",
+   "purchaseDate": "2020-05-17",
+   "cost": 30100,
+   "quantity": 4,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_022",
+   "name": "Leg Extension #2",
+   "type": "strength",
+   "brand": "Technogym",
+   "purchaseDate": "2025-11-04",
+   "cost": 54000,
+   "quantity": 2,
+   "condition": "good"
+  },
+  {
+   "id": "equ_023",
+   "name": "Olympic Barbell",
+   "type": "free_weights",
+   "brand": "Eleiko",
+   "purchaseDate": "2023-08-16",
+   "cost": 6000,
+   "quantity": 12,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_024",
+   "name": "Olympic Barbell #2",
+   "type": "free_weights",
+   "brand": "Domyos",
+   "purchaseDate": "2026-03-01",
+   "cost": 15300,
+   "quantity": 3,
+   "condition": "good"
+  },
+  {
+   "id": "equ_025",
+   "name": "Olympic Barbell #3",
+   "type": "free_weights",
+   "brand": "Domyos",
+   "purchaseDate": "2023-05-08",
+   "cost": 7000,
+   "quantity": 7,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_026",
+   "name": "Dumbbell Set",
+   "type": "free_weights",
+   "brand": "Rogue",
+   "purchaseDate": "2021-04-07",
+   "cost": 8000,
+   "quantity": 12,
+   "condition": "good"
+  },
+  {
+   "id": "equ_027",
+   "name": "Dumbbell Set #2",
+   "type": "free_weights",
+   "brand": "Rogue",
+   "purchaseDate": "2021-11-16",
+   "cost": 9000,
+   "quantity": 11,
+   "condition": "good"
+  },
+  {
+   "id": "equ_028",
+   "name": "Dumbbell Set #3",
+   "type": "free_weights",
+   "brand": "Rogue",
+   "purchaseDate": "2020-02-06",
+   "cost": 3000,
+   "quantity": 11,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_029",
+   "name": "Kettlebell Set",
+   "type": "free_weights",
+   "brand": "Domyos",
+   "purchaseDate": "2026-09-08",
+   "cost": 5900,
+   "quantity": 7,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_030",
+   "name": "Kettlebell Set #2",
+   "type": "free_weights",
+   "brand": "Rogue",
+   "purchaseDate": "2021-10-07",
+   "cost": 14700,
+   "quantity": 3,
+   "condition": "good"
+  },
+  {
+   "id": "equ_031",
+   "name": "Weight Plates Set",
+   "type": "free_weights",
+   "brand": "Domyos",
+   "purchaseDate": "2020-09-02",
+   "cost": 3500,
+   "quantity": 7,
+   "condition": "good"
+  },
+  {
+   "id": "equ_032",
+   "name": "Weight Plates Set #2",
+   "type": "free_weights",
+   "brand": "Domyos",
+   "purchaseDate": "2026-01-05",
+   "cost": 4700,
+   "quantity": 4,
+   "condition": "good"
+  },
+  {
+   "id": "equ_033",
+   "name": "EZ Curl Bar",
+   "type": "free_weights",
+   "brand": "Domyos",
+   "purchaseDate": "2023-11-23",
+   "cost": 13200,
+   "quantity": 5,
+   "condition": "good"
+  },
+  {
+   "id": "equ_034",
+   "name": "EZ Curl Bar #2",
+   "type": "free_weights",
+   "brand": "Eleiko",
+   "purchaseDate": "2024-01-07",
+   "cost": 5400,
+   "quantity": 6,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_035",
+   "name": "Battle Ropes",
+   "type": "functional",
+   "brand": "Reebok",
+   "purchaseDate": "2026-04-08",
+   "cost": 2300,
+   "quantity": 10,
+   "condition": "good"
+  },
+  {
+   "id": "equ_036",
+   "name": "Battle Ropes #2",
+   "type": "functional",
+   "brand": "TRX",
+   "purchaseDate": "2026-05-10",
+   "cost": 1600,
+   "quantity": 10,
+   "condition": "good"
+  },
+  {
+   "id": "equ_037",
+   "name": "Plyo Box",
+   "type": "functional",
+   "brand": "Reebok",
+   "purchaseDate": "2023-02-01",
+   "cost": 5800,
+   "quantity": 11,
+   "condition": "broken"
+  },
+  {
+   "id": "equ_038",
+   "name": "Plyo Box #2",
+   "type": "functional",
+   "brand": "TRX",
+   "purchaseDate": "2020-10-09",
+   "cost": 3800,
+   "quantity": 4,
+   "condition": "good"
+  },
+  {
+   "id": "equ_039",
+   "name": "Plyo Box #3",
+   "type": "functional",
+   "brand": "Domyos",
+   "purchaseDate": "2026-01-27",
+   "cost": 2800,
+   "quantity": 9,
+   "condition": "good"
+  },
+  {
+   "id": "equ_040",
+   "name": "Suspension Trainer",
+   "type": "functional",
+   "brand": "Reebok",
+   "purchaseDate": "2022-01-29",
+   "cost": 600,
+   "quantity": 11,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_041",
+   "name": "Suspension Trainer #2",
+   "type": "functional",
+   "brand": "TRX",
+   "purchaseDate": "2023-08-06",
+   "cost": 5100,
+   "quantity": 3,
+   "condition": "good"
+  },
+  {
+   "id": "equ_042",
+   "name": "Suspension Trainer #3",
+   "type": "functional",
+   "brand": "Reebok",
+   "purchaseDate": "2022-02-16",
+   "cost": 3800,
+   "quantity": 12,
+   "condition": "good"
+  },
+  {
+   "id": "equ_043",
+   "name": "Medicine Ball",
+   "type": "functional",
+   "brand": "TRX",
+   "purchaseDate": "2023-03-05",
+   "cost": 2500,
+   "quantity": 8,
+   "condition": "good"
+  },
+  {
+   "id": "equ_044",
+   "name": "Medicine Ball #2",
+   "type": "functional",
+   "brand": "Rogue",
+   "purchaseDate": "2021-01-29",
+   "cost": 3800,
+   "quantity": 12,
+   "condition": "good"
+  },
+  {
+   "id": "equ_045",
+   "name": "Medicine Ball #3",
+   "type": "functional",
+   "brand": "TRX",
+   "purchaseDate": "2022-01-01",
+   "cost": 700,
+   "quantity": 5,
+   "condition": "good"
+  },
+  {
+   "id": "equ_046",
+   "name": "Yoga Mats Pack",
+   "type": "functional",
+   "brand": "Rogue",
+   "purchaseDate": "2020-05-10",
+   "cost": 4100,
+   "quantity": 12,
+   "condition": "maintenance"
+  },
+  {
+   "id": "equ_047",
+   "name": "Resistance Bands",
+   "type": "functional",
+   "brand": "Reebok",
+   "purchaseDate": "2025-11-23",
+   "cost": 4400,
+   "quantity": 11,
+   "condition": "good"
+  },
+  {
+   "id": "equ_048",
+   "name": "Resistance Bands #2",
+   "type": "functional",
+   "brand": "Domyos",
+   "purchaseDate": "2022-06-23",
+   "cost": 4300,
+   "quantity": 3,
+   "condition": "good"
+  },
+  {
+   "id": "equ_049",
+   "name": "Resistance Bands #3",
+   "type": "functional",
+   "brand": "TRX",
+   "purchaseDate": "2025-07-05",
+   "cost": 5800,
+   "quantity": 3,
+   "condition": "good"
+  }
+ ]
+}

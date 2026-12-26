@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Connexion à FitPulse, application de gestion de salle de sport">
+  <meta name="theme-color" content="#0a0b0a">
+  <title>Connexion · FitPulse</title>
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/vendor/sweetalert2/sweetalert2.min.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/login.css">
+</head>
+<body class="login" data-title-key="auth.pageTitle">
+  <main class="login__layout">
+    <!-- Left side: photo + slogan -->
+    <section class="login__visual" aria-hidden="true">
+      <div class="login__visual-content">
+        <a class="login__logo" href="index.html" tabindex="-1">
+          <img src="assets/images/logo.png" alt="FitPulse" width="587" height="504">
+        </a>
+        <div>
+          <p class="login__visual-title display" data-i18n="auth.heroTitle">Gérez votre salle comme un pro</p>
+          <p class="login__visual-text" data-i18n="auth.heroText">Adhérents, coachs, cours, abonnements et équipements : tout au même endroit.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Right side: login form -->
+    <section class="login__panel" aria-labelledby="login-title">
+      <div class="login__top">
+        <a class="btn btn--ghost" href="index.html">
+          <i class="bi bi-arrow-left flip-rtl"></i><span data-i18n="auth.backToSite">Retour au site</span>
+        </a>
+        <div class="login__tools">
+          <div class="lang-switch" data-lang-switch></div>
+          <button type="button" class="icon-btn js-theme-toggle" data-i18n-aria="common.toggleTheme" aria-label="Thème">
+            <i class="bi bi-sun theme-icon--light"></i><i class="bi bi-moon-stars theme-icon--dark"></i>
+          </button>
+        </div>
+      </div>
+
+      <div class="login__card">
+        <p class="login__eyebrow"><i class="bi bi-lightning-charge" aria-hidden="true"></i><span data-i18n="landing.nav.memberArea">Espace gestion</span></p>
+        <h1 class="login__title" id="login-title" data-i18n="auth.title">Bon retour !</h1>
+        <p class="login__subtitle" data-i18n="auth.subtitle">Connectez-vous pour gérer votre salle de sport.</p>
+
+        <div class="login__alert" id="login-alert" role="alert" hidden>
+          <i class="bi bi-exclamation-octagon"></i><span data-i18n="auth.invalidCredentials">Email ou mot de passe incorrect.</span>
+        </div>
+
+        <form class="login__form" id="login-form" novalidate>
+          <div class="field">
+            <label class="field__label" for="email" data-i18n="auth.email">Adresse email</label>
+            <div class="input-icon">
+              <i class="bi bi-envelope"></i>
+              <input class="input" type="email" id="email" name="email" autocomplete="username" required
+                data-i18n-placeholder="auth.emailPlaceholder" placeholder="vous@exemple.com">
+            </div>
+            <p class="field__error" id="email-error" aria-live="polite"></p>
+          </div>
+
+          <div class="field">
+            <label class="field__label" for="password" data-i18n="auth.password">Mot de passe</label>
+            <div class="input-icon">
+              <i class="bi bi-lock"></i>
+              <input class="input" type="password" id="password" name="password" autocomplete="current-password" required minlength="6"
+                data-i18n-placeholder="auth.passwordPlaceholder" placeholder="Votre mot de passe">
+              <button type="button" class="input-icon__toggle" id="toggle-password" data-i18n-aria="auth.showPassword" aria-label="Afficher le mot de passe" aria-pressed="false">
+                <i class="bi bi-eye"></i>
+              </button>
+            </div>
+            <p class="field__error" id="password-error" aria-live="polite"></p>
+          </div>
+
+          <button type="submit" class="btn btn--primary btn--lg btn--block">
+            <span data-i18n="auth.submit">Se connecter</span><i class="bi bi-arrow-right flip-rtl"></i>
+          </button>
+        </form>
+
+        <div class="demo">
+          <p class="demo__title" data-i18n="auth.demoAccounts">Comptes de démonstration (cliquez pour remplir)</p>
+          <div class="demo__list">
+            <button type="button" class="demo__item" data-email="admin@app.com" data-password="admin123">
+              <i class="bi bi-person-gear"></i>
+              <span><strong data-i18n="common.role.admin">Administrateur</strong><small>admin@app.com · admin123</small></span>
+            </button>
+            <button type="button" class="demo__item" data-email="user@app.com" data-password="user123">
+              <i class="bi bi-person"></i>
+              <span><strong data-i18n="common.role.user">Utilisateur</strong><small>user@app.com · user123</small></span>
+            </button>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <script src="assets/vendor/sweetalert2/sweetalert2.min.js"></script>
+  <script type="module" src="js/pages/login.js"></script>
+</body>
+</html>

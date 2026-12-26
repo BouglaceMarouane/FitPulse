@@ -1,0 +1,16 @@
+# Report, slides and their sources (school deliverables, not needed to run the app)
+livrables/
+Projet.pdf
+*.zip
+
+# Editors / OS
+.vscode/
+.idea/
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Python / Node leftovers
+__pycache__/
+*.pyc
+node_modules/

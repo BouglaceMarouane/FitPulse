@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FitPulse - application de gestion de salle de sport">
+  <meta name="theme-color" content="#0a0b0a">
+  <title>FitPulse · Gestion</title>
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/vendor/sweetalert2/sweetalert2.min.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/app.css">
+</head>
+<body class="app is-loading">
+  <a class="skip-link" href="#main" data-i18n="common.menu">Menu</a>
+
+  <!-- ===== Sidebar (side menu) ===== -->
+  <aside class="sidebar" id="sidebar" aria-label="Navigation">
+    <a class="brand" href="index.html">
+      <img class="brand__logo" src="assets/images/logo-mark.png" alt="" width="52" height="52">
+      <span class="brand__name">FitPulse</span>
+    </a>
+
+    <nav class="sidebar__nav">
+      <p class="sidebar__section" data-i18n="nav.main">Principal</p>
+      <a class="sidebar__link" href="#/dashboard" data-route="dashboard">
+        <i class="bi bi-grid-1x2"></i><span data-i18n="nav.dashboard">Tableau de bord</span>
+      </a>
+      <p class="sidebar__section" data-i18n="nav.management">Gestion</p>
+      <a class="sidebar__link" href="#/members" data-route="members">
+        <i class="bi bi-people"></i><span data-i18n="nav.members">Adhérents</span>
+      </a>
+      <a class="sidebar__link" href="#/coaches" data-route="coaches">
+        <i class="bi bi-person-badge"></i><span data-i18n="nav.coaches">Coachs</span>
+      </a>
+      <a class="sidebar__link" href="#/classes" data-route="classes">
+        <i class="bi bi-calendar2-week"></i><span data-i18n="nav.classes">Cours</span>
+      </a>
+      <a class="sidebar__link" href="#/subscriptions" data-route="subscriptions">
+        <i class="bi bi-credit-card-2-front"></i><span data-i18n="nav.subscriptions">Abonnements</span>
+      </a>
+      <a class="sidebar__link" href="#/equipment" data-route="equipment">
+        <i class="bi bi-tools"></i><span data-i18n="nav.equipment">Équipements</span>
+      </a>
+    </nav>
+
+    <div class="sidebar__footer">
+      <div class="sidebar__promo">
+        <i class="bi bi-fire"></i>
+        <p><strong>FitPulse</strong><span data-i18n="landing.hero.tag">Entraînez-vous avec un objectif</span></p>
+      </div>
+      <button type="button" class="sidebar__link js-reset js-admin-only">
+        <i class="bi bi-arrow-counterclockwise"></i><span data-i18n="common.resetData">Réinitialiser les données</span>
+      </button>
+      <button type="button" class="sidebar__link js-logout">
+        <i class="bi bi-box-arrow-left flip-rtl"></i><span data-i18n="common.logout">Déconnexion</span>
+      </button>
+    </div>
+  </aside>
+  <div class="sidebar-overlay" id="sidebar-overlay"></div>
+
+  <!-- ===== Navbar ===== -->
+  <header class="topbar">
+    <button type="button" class="icon-btn" id="sidebar-toggle" data-i18n-aria="common.toggleMenu" aria-label="Menu">
+      <i class="bi bi-layout-sidebar"></i>
+    </button>
+
+    <div class="global-search">
+      <label class="search-box search-box--top">
+        <i class="bi bi-search"></i>
+        <input type="search" id="global-search" class="search-box__input" autocomplete="off"
+          data-i18n-placeholder="search.placeholder" data-i18n-aria="search.placeholder" placeholder="Rechercher partout…">
+        <kbd class="kbd">/</kbd>
+      </label>
+      <ul class="global-results" id="global-results" hidden></ul>
+    </div>
+
+    <div class="topbar__actions">
+      <span class="offline-badge"><i class="bi bi-wifi-off"></i><span data-i18n="common.offline">Hors ligne</span></span>
+
+      <div class="lang-switch" data-lang-switch></div>
+
+      <button type="button" class="icon-btn js-theme-toggle" data-i18n-title="common.toggleTheme" data-i18n-aria="common.toggleTheme" title="Thème" aria-label="Thème">
+        <i class="bi bi-sun theme-icon--light"></i><i class="bi bi-moon-stars theme-icon--dark"></i>
+      </button>
+
+      <div class="user-menu">
+        <button type="button" class="user-menu__btn" id="user-menu-btn" aria-haspopup="true" aria-expanded="false" aria-controls="user-menu">
+          <span class="js-user-avatar"></span>
+          <span class="user-menu__text">
+            <span class="user-menu__name js-user-name">Admin</span>
+            <span class="user-menu__role js-user-role">Administrateur</span>
+          </span>
+          <i class="bi bi-chevron-down"></i>
+        </button>
+        <div class="user-menu__dropdown" id="user-menu" hidden>
+          <button type="button" class="menu-item js-reset js-admin-only">
+            <i class="bi bi-arrow-counterclockwise"></i><span data-i18n="common.resetData">Réinitialiser les données</span>
+          </button>
+          <button type="button" class="menu-item menu-item--danger js-logout">
+            <i class="bi bi-box-arrow-right flip-rtl"></i><span data-i18n="common.logout">Déconnexion</span>
+          </button>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <!-- ===== Page content (filled by the router) ===== -->
+  <main class="main" id="main" tabindex="-1">
+    <div class="loader" role="status"><span class="loader__spinner"></span><span data-i18n="common.loading">Chargement…</span></div>
+  </main>
+
+  <script src="assets/vendor/chartjs/chart.umd.min.js"></script>
+  <script src="assets/vendor/sweetalert2/sweetalert2.min.js"></script>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

@@ -1,0 +1,11 @@
+{
+  "name": "FitPulse - Gym Management",
+  "short_name": "FitPulse",
+  "start_url": "index.html",
+  "display": "standalone",
+  "background_color": "#0a0b0a",
+  "theme_color": "#0a0b0a",
+  "icons": [
+    { "src": "assets/images/favicon.png", "sizes": "64x64", "type": "image/png" }
+  ]
+}

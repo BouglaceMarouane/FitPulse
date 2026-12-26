@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="fr" dir="ltr" data-theme="dark">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="FitPulse - salle de sport moderne : coachs experts, cours collectifs et abonnements adaptés à chaque objectif.">
+  <meta name="theme-color" content="#0a0b0a">
+  <title>Accueil · FitPulse</title>
+  <link rel="icon" href="assets/images/favicon.png" type="image/png">
+  <link rel="manifest" href="manifest.json">
+  <link rel="stylesheet" href="assets/vendor/bootstrap-icons/bootstrap-icons.min.css">
+  <link rel="stylesheet" href="assets/css/base.css">
+  <link rel="stylesheet" href="assets/css/landing.css">
+</head>
+<body class="landing" data-title-key="landing.pageTitle">
+  <!-- ===== Navigation ===== -->
+  <header class="lnav theme-dark" id="lnav">
+    <div class="container lnav__inner">
+      <a class="brand" href="#home">
+        <img class="brand__logo" src="assets/images/logo-mark.png" alt="" width="52" height="52">
+        <span class="brand__name">FitPulse</span>
+      </a>
+      <nav class="lnav__links" id="lnav-links" aria-label="Navigation">
+        <a href="#home" class="is-active" data-i18n="landing.nav.home">Accueil</a>
+        <a href="#about" data-i18n="landing.nav.about">À propos</a>
+        <a href="#programs" data-i18n="landing.nav.programs">Programmes</a>
+        <a href="#coaches" data-i18n="landing.nav.coaches">Coachs</a>
+        <a href="#pricing" data-i18n="landing.nav.pricing">Tarifs</a>
+        <a href="#contact" data-i18n="landing.nav.contact">Contact</a>
+        <!-- Only in the phone / tablet menu -->
+        <div class="lnav__menu-foot">
+          <a class="btn btn--primary btn--lg btn--block" href="login.html"><i class="bi bi-speedometer2"></i><span data-i18n="landing.nav.memberArea">Espace gestion</span></a>
+        </div>
+      </nav>
+      <div class="lnav__actions">
+        <div class="lang-switch" data-lang-switch></div>
+        <button type="button" class="icon-btn js-theme-toggle" data-i18n-aria="common.toggleTheme" aria-label="Thème">
+          <i class="bi bi-sun theme-icon--light"></i><i class="bi bi-moon-stars theme-icon--dark"></i>
+        </button>
+        <a class="btn btn--primary lnav__cta" href="login.html">
+          <i class="bi bi-speedometer2"></i><span data-i18n="landing.nav.memberArea">Espace gestion</span>
+        </a>
+        <button type="button" class="icon-btn lnav__burger" id="lnav-burger" aria-expanded="false" aria-controls="lnav-links" data-i18n-aria="common.menu" aria-label="Menu">
+          <i class="bi bi-list"></i>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main>
+    <!-- ===== Hero ===== -->
+    <section class="hero theme-dark" id="home">
+      <div class="container hero__inner">
+        <div class="hero__content">
+          <p class="eyebrow reveal"><i class="bi bi-lightning-charge"></i><span data-i18n="landing.hero.tag">Entraînez-vous avec un objectif</span></p>
+          <h1 class="hero__title display reveal">
+            <span class="text-accent" data-i18n="landing.hero.title1">Plus fort</span>
+            <span data-i18n="landing.hero.title2">chaque jour</span>
+          </h1>
+          <p class="hero__text reveal" data-i18n="landing.hero.text">Une salle moderne, des coachs passionnés et des programmes adaptés à chaque objectif.</p>
+          <div class="hero__actions reveal">
+            <a class="btn btn--primary btn--lg" href="#pricing"><span data-i18n="landing.hero.cta">Voir les abonnements</span><i class="bi bi-arrow-right flip-rtl"></i></a>
+            <a class="btn btn--ghost btn--lg" href="#programs"><i class="bi bi-play-circle"></i><span data-i18n="landing.hero.cta2">Découvrir les cours</span></a>
+          </div>
+        </div>
+      </div>
+      <div class="hero__visual" aria-hidden="true">
+        <img src="assets/images/hero.jpg" alt="" width="1300" height="1625" fetchpriority="high">
+      </div>
+    </section>
+
+    <!-- ===== Marquee ===== -->
+    <div class="marquee" aria-hidden="true">
+      <div class="marquee__track" id="marquee-track"></div>
+    </div>
+
+    <!-- ===== About + key figures (numbers computed from the data) ===== -->
+    <section class="section" id="about">
+      <div class="container">
+        <!-- "Bento" grid: the boxes go down like a staircase (6 columns, 3 rows) -->
+        <div class="bento">
+        <div class="bento__cell bento__stat bento--a reveal" style="--delay:0ms">
+          <span class="bento__label" data-i18n="landing.stats.members">Adhérents actifs</span>
+          <strong class="bento__number"><span data-count="members">0</span><span class="text-accent">+</span></strong>
+        </div>
+          <div class="bento__intro bento--b reveal">
+            <p class="eyebrow"><i class="bi bi-lightning-charge"></i><span data-i18n="landing.about.tag">À propos</span></p>
+            <h2 class="bento__title display">
+              <span class="text-accent" data-i18n="landing.about.title1">Entraînez-vous plus dur,</span>
+              <span data-i18n="landing.about.title2">devenez plus fort ensemble</span>
+            </h2>
+            <p class="bento__text" data-i18n="landing.about.text">Chez FitPulse, le fitness est bien plus qu'un entraînement.</p>
+          </div>
+        <div class="bento__cell bento__stat bento__stat--accent bento--c reveal" style="--delay:80ms">
+          <span class="bento__label" data-i18n="landing.stats.coaches">Coachs experts</span>
+          <strong class="bento__number"><span data-count="coaches">0</span><span>+</span></strong>
+        </div>
+        <div class="bento__cell bento__stat bento--d reveal" style="--delay:160ms">
+          <span class="bento__label" data-i18n="landing.stats.classes">Cours par semaine</span>
+          <strong class="bento__number"><span data-count="classes">0</span><span class="text-accent">+</span></strong>
+        </div>
+        <div class="bento__cell bento__stat bento--e reveal" style="--delay:240ms">
+          <span class="bento__label" data-i18n="landing.stats.experience">Années d'expérience</span>
+          <strong class="bento__number"><span data-count="experience">0</span><span class="text-accent">+</span></strong>
+        </div>
+          <div class="bento__cell bento__mission bento--f reveal" style="--delay:320ms">
+            <h3 class="bento__mission-title display" data-i18n="landing.about.missionTitle">Mission &amp; vision</h3>
+            <p class="bento__mission-text" data-i18n="landing.about.missionText">Notre mission : rendre le sport accessible à tous.</p>
+            <a class="bento__link" href="#services"><span data-i18n="landing.about.missionCta">Découvrir nos services</span><i class="bi bi-arrow-right flip-rtl" aria-hidden="true"></i></a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Services ===== -->
+    <section class="section" id="services">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="eyebrow"><i class="bi bi-lightning-charge"></i><span data-i18n="landing.services.tag">Nos services</span></p>
+            <h2 class="section__title display" data-i18n="landing.services.title">Tout ce dont vous avez besoin pour devenir plus fort</h2>
+          </div>
+          <p class="section__intro" data-i18n="landing.services.intro">Un accompagnement complet, que vous débutiez ou que vous prépariez une compétition.</p>
+        </div>
+        <div class="services">
+          <article class="photo-card photo-card--tall reveal">
+            <img src="assets/images/personal-training.jpg" alt="" loading="lazy" width="800" height="1000">
+            <div class="photo-card__body">
+              <span class="tag">01</span>
+              <h3 class="photo-card__title display" data-i18n="landing.services.personal">Coaching personnel</h3>
+              <p class="photo-card__text" data-i18n="landing.services.personalText">Un programme sur mesure et un suivi individuel.</p>
+            </div>
+          </article>
+          <article class="photo-card photo-card--tall reveal" style="--delay:80ms">
+            <img src="assets/images/strength.jpg" alt="" loading="lazy" width="800" height="1000">
+            <div class="photo-card__body">
+              <span class="tag">02</span>
+              <h3 class="photo-card__title display" data-i18n="landing.services.strength">Musculation</h3>
+              <p class="photo-card__text" data-i18n="landing.services.strengthText">Des machines et des poids libres de qualité professionnelle.</p>
+            </div>
+          </article>
+          <article class="photo-card photo-card--tall reveal" style="--delay:160ms">
+            <img src="assets/images/group.jpg" alt="" loading="lazy" width="800" height="1000">
+            <div class="photo-card__body">
+              <span class="tag">03</span>
+              <h3 class="photo-card__title display" data-i18n="landing.services.group">Cours collectifs</h3>
+              <p class="photo-card__text" data-i18n="landing.services.groupText">L'énergie du groupe pour aller plus loin.</p>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- ===== Programs (filled from the data) ===== -->
+    <section class="section" id="programs">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="eyebrow"><i class="bi bi-lightning-charge"></i><span data-i18n="landing.programs.tag">Programmes</span></p>
+            <h2 class="section__title display" data-i18n="landing.programs.title">Des cours pour chaque objectif</h2>
+          </div>
+          <p class="section__intro" data-i18n="landing.programs.intro">Six disciplines encadrées par nos coachs, du matin au soir, pour tous les niveaux.</p>
+        </div>
+        <div class="programs" id="programs-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Team (filled from the data) ===== -->
+    <section class="section" id="coaches">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="eyebrow"><i class="bi bi-lightning-charge"></i><span data-i18n="landing.team.tag">Nos experts</span></p>
+            <h2 class="section__title display" data-i18n="landing.team.title">L'équipe qui guide votre transformation</h2>
+          </div>
+          <p class="section__intro" data-i18n="landing.team.intro">Des coachs certifiés qui vous accompagnent séance après séance.</p>
+        </div>
+        <div class="team" id="team-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Pricing (filled from the data) ===== -->
+    <section class="section" id="pricing">
+      <div class="container">
+        <div class="section__head reveal">
+          <div>
+            <p class="eyebrow"><i class="bi bi-lightning-charge"></i><span data-i18n="landing.pricing.tag">Tarifs</span></p>
+            <h2 class="section__title display" data-i18n="landing.pricing.title">Choisissez votre formule</h2>
+          </div>
+          <p class="section__intro" data-i18n="landing.pricing.intro">Des formules simples, sans frais cachés.</p>
+        </div>
+        <div class="pricing" id="pricing-grid"></div>
+      </div>
+    </section>
+
+    <!-- ===== Call to action ===== -->
+    <section class="section section--cta">
+      <div class="container">
+        <div class="cta theme-dark reveal">
+          <div class="cta__content">
+            <p class="eyebrow"><i class="bi bi-lightning-charge"></i><span data-i18n="landing.cta.tag">Séance d'essai gratuite</span></p>
+            <h2 class="cta__title display" data-i18n="landing.cta.title">Construisons votre futur plus fort</h2>
+            <p class="cta__text" data-i18n="landing.cta.text">Réservez une séance découverte gratuite et rencontrez nos coachs.</p>
+            <button type="button" class="btn btn--primary btn--lg" data-request="trial"><i class="bi bi-calendar-check"></i><span data-i18n="landing.cta.button">Réserver une séance</span></button>
+          </div>
+          <div class="cta__media" aria-hidden="true">
+            <img src="assets/images/cta.jpg" alt="" loading="lazy" width="1600" height="1067">
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <!-- ===== Lime band between the page and the footer (same colors in both themes) ===== -->
+  <div class="strip theme-dark" aria-hidden="true">
+    <div class="marquee__track strip__track" id="strip-track"></div>
+  </div>
+
+  <!-- ===== Footer ===== -->
+  <footer class="footer theme-dark" id="contact">
+    <div class="container footer__grid">
+      <div class="footer__brand">
+        <a class="brand" href="#home">
+          <img class="brand__logo" src="assets/images/logo-mark.png" alt="" width="52" height="52" loading="lazy">
+          <span class="brand__name">FitPulse</span>
+        </a>
+        <p class="footer__text" data-i18n="landing.footer.text">La salle de sport qui vous pousse à donner le meilleur de vous-même.</p>
+        <!-- Newsletter: checked with the shared validator, saved in localStorage -->
+        <form class="footer__form" id="newsletter-form" novalidate>
+          <label class="footer__label" for="newsletter-email" data-i18n="landing.footer.newsTitle">Recevez nos conseils et nos offres</label>
+          <div class="footer__field">
+            <input type="email" id="newsletter-email" name="email" autocomplete="email" placeholder="votre@email.com" data-i18n-placeholder="landing.footer.newsPlaceholder" aria-describedby="newsletter-msg">
+            <button class="footer__submit" type="submit" data-i18n-aria="landing.footer.newsButton" aria-label="S'inscrire"><i class="bi bi-arrow-right flip-rtl" aria-hidden="true"></i></button>
+          </div>
+          <p class="footer__msg" id="newsletter-msg" role="status" aria-live="polite"></p>
+        </form>
+      </div>
+
+      <nav aria-labelledby="footer-explore">
+        <h3 class="footer__title" id="footer-explore" data-i18n="landing.footer.explore">Explorer</h3>
+        <ul class="footer__list">
+          <li><a href="#about" data-i18n="landing.nav.about">À propos</a></li>
+          <li><a href="#programs" data-i18n="landing.nav.programs">Programmes</a></li>
+          <li><a href="#coaches" data-i18n="landing.nav.coaches">Coachs</a></li>
+          <li><a href="#pricing" data-i18n="landing.nav.pricing">Tarifs</a></li>
+          <li><a href="login.html" data-i18n="landing.nav.memberArea">Espace gestion</a></li>
+        </ul>
+      </nav>
+
+      <div>
+        <h3 class="footer__title" data-i18n="landing.footer.hoursTitle">Horaires</h3>
+        <ul class="footer__list footer__hours" id="footer-hours">
+          <li data-days="1,2,3,4,5"><span data-i18n="landing.footer.weekdays">Lundi – Vendredi</span><span dir="ltr">06:00 – 23:00</span></li>
+          <li data-days="6"><span data-i18n="landing.footer.saturday">Samedi</span><span dir="ltr">07:00 – 22:00</span></li>
+          <li data-days="0"><span data-i18n="landing.footer.sunday">Dimanche</span><span dir="ltr">08:00 – 22:00</span></li>
+        </ul>
+        <p class="footer__status" id="open-status"></p>
+      </div>
+
+      <div>
+        <h3 class="footer__title" data-i18n="landing.footer.contact">Contact</h3>
+        <ul class="footer__list footer__contact">
+          <li><i class="bi bi-geo-alt" aria-hidden="true"></i><span data-i18n="landing.footer.address">123 Boulevard Anfa, Casablanca</span></li>
+          <li><i class="bi bi-telephone" aria-hidden="true"></i><a href="tel:+212522000000" dir="ltr">+212 5 22 00 00 00</a></li>
+          <li><i class="bi bi-envelope" aria-hidden="true"></i><a href="mailto:contact@fitpulse.ma">contact@fitpulse.ma</a></li>
+        </ul>
+      </div>
+    </div>
+
+    <p class="footer__giant" aria-hidden="true" dir="ltr">FitPulse</p>
+
+    <div class="footer__bottom">
+      <div class="container footer__bottom-inner">
+        <p>© <span id="year">2026</span> FitPulse. <span data-i18n="landing.footer.rights">Tous droits réservés.</span></p>
+        <ul class="footer__social" aria-label="Social">
+          <li><a href="#contact" aria-label="Instagram"><i class="bi bi-instagram"></i></a></li>
+          <li><a href="#contact" aria-label="Facebook"><i class="bi bi-facebook"></i></a></li>
+          <li><a href="#contact" aria-label="YouTube"><i class="bi bi-youtube"></i></a></li>
+          <li><a href="#contact" aria-label="TikTok"><i class="bi bi-tiktok"></i></a></li>
+        </ul>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Back to top (shown by landing.js after the hero) -->
+  <button type="button" class="to-top theme-dark" id="to-top" data-i18n-aria="landing.backToTop" aria-label="Retour en haut">
+    <svg class="to-top__ring" viewBox="0 0 36 36" aria-hidden="true">
+      <circle class="to-top__track" cx="18" cy="18" r="16" pathLength="100"></circle>
+      <circle class="to-top__progress" id="to-top-progress" cx="18" cy="18" r="16" pathLength="100"></circle>
+    </svg>
+    <i class="bi bi-arrow-up" aria-hidden="true"></i>
+  </button>
+
+  <script type="module" src="js/pages/landing.js"></script>
+</body>
+</html>
