@@ -12,7 +12,6 @@
   <img src="https://img.shields.io/badge/JavaScript-ES6%2B-F7DF1E?logo=javascript&logoColor=black" alt="JavaScript ES6+"/>
   <img src="https://img.shields.io/badge/Chart.js-4-FF6384?logo=chartdotjs&logoColor=white" alt="Chart.js"/>
   <img src="https://img.shields.io/badge/SweetAlert2-11-7066E0" alt="SweetAlert2"/>
-  <img src="https://img.shields.io/badge/framework-none-C6F432?labelColor=0A0B0A" alt="No framework"/>
 </p>
 
 ## ✨ About the project
