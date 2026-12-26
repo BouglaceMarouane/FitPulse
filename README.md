@@ -14,6 +14,12 @@
   <img src="https://img.shields.io/badge/SweetAlert2-11-7066E0" alt="SweetAlert2"/>
 </p>
 
+<p align="center">
+  <a href="https://fitpulse-rho-rose.vercel.app">
+    <img src="https://img.shields.io/badge/%F0%9F%9A%80%20Live%20demo-fitpulse--rho--rose.vercel.app-C6F432?style=for-the-badge&labelColor=0A0B0A" alt="Live demo"/>
+  </a>
+</p>
+
 ## ✨ About the project
 
 **FitPulse** is a complete web application for managing a gym, built with **plain HTML5, CSS3 and JavaScript (ES6 modules and classes)**. No React, no Angular, no Vue, no build step.
@@ -151,6 +157,10 @@ FitPulse/
 ```
 
 **The key idea:** each entity is described by a config object (fields, columns, filters, validation rules). A single class, `EntityPage`, reads it and builds the list, the form and the details view, so adding an entity needs no new component.
+
+## 🌍 Try it online
+
+👉 **[fitpulse-rho-rose.vercel.app](https://fitpulse-rho-rose.vercel.app)**: open the website, click **"Espace gestion"** and log in with one of the [demo accounts](#-demo-accounts) below.
 
 ## ⚙️ Run it locally
 
