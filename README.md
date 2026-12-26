@@ -3,7 +3,7 @@
 </p>
 
 <p align="center">
-  <img src="assets/images/logo-mark.png" width="90" alt="FitPulse logo"/>
+  <img src="assets/images/logo.png" width="230" alt="FitPulse logo"/>
 </p>
 
 <p align="center">
